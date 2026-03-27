@@ -1,0 +1,5 @@
+# Example exclude list — skip these ID when download
+
+UP000000311
+UP000000314
+UP000000437
